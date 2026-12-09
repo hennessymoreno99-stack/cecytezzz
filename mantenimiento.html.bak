@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Plantilla</title>
+    <link type="text/css" rel="stylesheet" href="../pweb%20sobre%20mi/estilos/styleguardado.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="encabezado">
+        <div id="Menu">
+          <ul id="lista_menu">
+            <li id="emenu"><a href="index.html">Bienvenida</a></li>
+            <li id="emenu"><a href="ventas.html">Ventas</a></li>
+            <li id="emenu"><a href="mantenimiento.html">Mantenimiento</a></li>
+            <li id="emenu"><a href="animaciondigital.html">Animacion</a> </li>
+            <li id="emenu"><a href="alimentos.html">Alimentos</a></li>
+            <li id="emenu"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="contenido">contenido</div>
+      <br>
+      <h1>TÉCNICO EN MANTENIMIENTO</h1>
+      <p>La carrera de Mantenimiento Automotriz te prepara para diagnosticar,
+        reparar y dar mantenimiento a vehículos.Aprenderás sobre motores de
+        gasolina y diésel, frenos, </p>
+      <p>suspensión, transmisión, sistema eléctrico y diagnóstico con escáner.
+        Todo con práctica en taller, con herramientas reales.Al salir tienes tu
+        bachillerato y puedes </p>
+      <p>trabajar </p>
+      <p>en talleres, agencias automotrices o empresas de transporte, poner tu
+        propio taller, o seguir estudiando ingeniería mecánica o automotriz.Es
+        ideal si te gustan los </p>
+      <p>carros </p>
+      <p>y aprender haciendo.</p>
+      <img src="imagenes/kgmmf.jpeg" alt="" style="width: 455px; height: 339px;">
+      <div id="Pie"> Hennesey Navarrte Moreno <br>
+        Animacion Digital <br>
+        CECyTE Lazaro Cardenas <br>
+        Derechos reservados</div>
+    </div>
+  </body>
+</html>

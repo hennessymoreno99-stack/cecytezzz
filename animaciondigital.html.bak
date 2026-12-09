@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Plantilla</title>
+    <link type="text/css" rel="stylesheet" href="../pweb%20sobre%20mi/estilos/styleguardado.css">
+  </head>
+  <body>
+    <div id="Contenedor">
+      <div id="encabezado">
+        <div id="Menu">
+          <ul id="lista_menu">
+            <li id="emenu"><a href="index.html">Bienvenida</a></li>
+            <li id="emenu"><a href="ventas.html">Ventas</a></li>
+            <li id="emenu"><a href="mantenimiento.html">Mantenimiento</a></li>
+            <li id="emenu"><a href="animaciondigital.html">Animacion</a> </li>
+            <li id="emenu"><a href="alimentos.html">Alimentos</a></li>
+            <li id="emenu"><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="contenido">contenido</div>
+      <br>
+      <h1>TÉCNICO EN ANIMACIÓN DIGITAL</h1>
+      En Técnico en Animación Digital se trabaja principalmente con
+      computadoras, programas de diseño y herramientas digitales.<br>
+      <br>
+      Los alumnos pueden realizar proyectos como:<br>
+      <br>
+      Dibujos digitales.<br>
+      <br>
+      Edición y retoque de imágenes.<br>
+      <br>
+      Animaciones.<br>
+      <br>
+      Diseño gráfico.<br>
+      <br>
+      Contenido audiovisual.<br>
+      <br>
+      Creación de personajes y escenarios.<br>
+      <br>
+      Proyectos creativos y digitales.<br>
+      <br>
+      Es una opción que combina el uso de la tecnología con la creatividad,
+      permitiendo desarrollar proyectos visuales y audiovisuales.<br>
+      <br>
+      Materiales y herramientas: computadoras, tabletas gráficas, cámaras,
+      audífonos, micrófonos y programas de diseño, edición y animación.
+      <div style="text-align: justify;"><br>
+      </div>
+      <img src="imagenes/YCVJ1592.JPG" alt="" style="width: 451px; height: 331px;">
+      <p><br>
+      </p>
+      <div id="Pie"> Hennesey Navarrte Moreno <br>
+        Animacion Digital <br>
+        CECyTE Lazaro Cardenas <br>
+        Derechos reservados</div>
+    </div>
+  </body>
+</html>
